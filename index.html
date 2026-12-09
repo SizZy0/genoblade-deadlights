@@ -1,0 +1,671 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genoblade Deadlights | Documento Geral</title>
+
+<style>
+:root {
+    --background: #0b0d18;
+    --surface: #15192a;
+    --surface-light: #1d2338;
+    --primary: #9c8cff;
+    --secondary: #62d9e8;
+    --text: #e9eaf5;
+    --muted: #a3a8bd;
+    --border: #303752;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.7;
+    padding: 30px 16px;
+}
+
+.container {
+    max-width: 1050px;
+    margin: auto;
+}
+
+header {
+    text-align: center;
+    padding: 65px 25px;
+    margin-bottom: 35px;
+    background: linear-gradient(135deg, #191c38, #102b3b);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+}
+
+header h1 {
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    color: var(--primary);
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: var(--secondary);
+    font-size: 1.1rem;
+}
+
+.subtitle {
+    color: var(--muted);
+    margin-top: 15px;
+}
+
+section {
+    margin-bottom: 25px;
+    padding: 28px;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+h2 {
+    color: var(--primary);
+    font-size: 1.45rem;
+    margin-bottom: 18px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--border);
+}
+
+h3 {
+    color: var(--secondary);
+    font-size: 1.08rem;
+    margin: 22px 0 8px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+ul {
+    padding-left: 23px;
+    margin: 10px 0;
+}
+
+li {
+    margin-bottom: 7px;
+}
+
+.label {
+    color: var(--secondary);
+    font-weight: bold;
+}
+
+.card {
+    background: var(--surface-light);
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    padding: 18px;
+    margin: 14px 0;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.note {
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 11px;
+    margin: 4px;
+    border-radius: 20px;
+    background: #292d49;
+    color: var(--secondary);
+    font-size: 0.85rem;
+}
+
+footer {
+    text-align: center;
+    color: var(--muted);
+    padding: 30px 10px;
+    font-size: 0.9rem;
+}
+
+@media print {
+    body {
+        background: white;
+        color: #222;
+        padding: 0;
+    }
+
+    section, header, .card {
+        background: white;
+        color: #222;
+        border: 1px solid #ccc;
+        break-inside: avoid;
+    }
+
+    h2, h3, header h1, header p, .label {
+        color: #333;
+    }
+
+    .subtitle, .note, footer {
+        color: #555;
+    }
+
+    .tag {
+        background: #eee;
+        color: #222;
+    }
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<header>
+    <h1>GENOBLADE DEADLIGHTS</h1>
+    <p>Documento Geral do Projeto</p>
+    <div class="subtitle">
+        RPG de exploração e ação em 3D
+        <br>
+        Fantasia • Ficção Científica • Mitologia • Espiritualidade
+    </div>
+</header>
+
+<section>
+    <h2>01. Identidade do Jogo</h2>
+
+    <div class="card">
+        <p><span class="label">Nome:</span> Genoblade Deadlights</p>
+        <p><span class="label">Gênero:</span> RPG de exploração e ação em 3D</p>
+        <p><span class="label">Identidade:</span> Fantasia e ficção científica</p>
+        <p><span class="label">Modelo:</span> Gratuito</p>
+        <p><span class="label">Plataforma inicial prevista:</span> Google Play Store</p>
+        <p><span class="label">Outras plataformas possíveis:</span> Xbox, PlayStation 5 e outras.</p>
+    </div>
+
+    <p>
+        Genoblade Deadlights é um RPG que combina exploração,
+        combate em equipe, desenvolvimento de personagens e uma
+        narrativa envolvendo a humanidade, entidades divinas e
+        fenômenos que ultrapassam a compreensão humana.
+    </p>
+
+    <p>
+        O projeto busca construir uma identidade própria por meio
+        da combinação entre tecnologia, magia, espiritualidade,
+        mitologia e conceitos científicos.
+    </p>
+</section>
+
+<section>
+    <h2>02. Conceito e Proposta</h2>
+
+    <p>
+        A proposta é oferecer uma experiência de RPG na qual o
+        jogador possa explorar diferentes mundos, conhecer
+        personagens com histórias próprias, construir equipes
+        e enfrentar ameaças.
+    </p>
+
+    <ul>
+        <li>Exploração de diferentes mundos e regiões.</li>
+        <li>Personagens com histórias e habilidades próprias.</li>
+        <li>Combates e combinações de ataques.</li>
+        <li>Construção de equipes e desenvolvimento de builds.</li>
+        <li>Progressão vinculada à narrativa e às missões.</li>
+        <li>Descoberta de mistérios e acontecimentos do universo.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>03. Gameplay e Jogabilidade</h2>
+
+    <h3>Exploração</h3>
+    <p>
+        A exploração será livre, com inspiração na estrutura de
+        exploração de The Legend of Zelda. O jogador poderá
+        percorrer diferentes ambientes, descobrir locais,
+        encontrar personagens e realizar missões.
+    </p>
+    <p>
+        O acesso a determinadas áreas será acompanhado pela
+        progressão, permitindo desbloquear novas regiões e
+        lugares secretos conforme o avanço na história.
+    </p>
+
+    <h3>Combate</h3>
+    <p>
+        O jogo terá batalhas frequentes e intensas, com utilização
+        de equipes, habilidades e combinações de ataques.
+    </p>
+    <p>
+        <span class="label">Sistema em estudo:</span>
+        combate por turnos ou combate de ação mais acelerada.
+        A decisão dependerá da experiência das batalhas,
+        das animações, dos efeitos sonoros e da trilha sonora.
+    </p>
+
+    <h3>Equipes e Personagens</h3>
+    <p>
+        O jogador poderá formar equipes utilizando diferentes
+        personagens, cada um com suas próprias habilidades,
+        ferramentas e características.
+    </p>
+
+    <h3>Progressão</h3>
+    <p>
+        A progressão estará ligada à conclusão de missões,
+        ao desenvolvimento dos personagens e à exploração
+        do universo.
+    </p>
+
+    <h3>Equipamentos e Builds</h3>
+    <p>
+        O jogo contará com equipamentos, armas e ferramentas
+        que poderão ser utilizados na construção e organização
+        das builds dos personagens.
+    </p>
+
+    <h3>Sistema de Gacha</h3>
+    <p>
+        O sistema de gacha será uma interface para obtenção de
+        personagens, acesso a equipamentos e organização das builds.
+    </p>
+    <p>
+        Todos os personagens jogáveis poderão ser obtidos e
+        liberados por meio da progressão e da conclusão de missões.
+        A proposta é garantir acesso de 100% aos personagens.
+    </p>
+    <p>
+        As skins exclusivas poderão ser disponibilizadas por
+        eventos ou aquisição paga.
+    </p>
+</section>
+
+<section>
+    <h2>04. Plataformas e Disponibilidade</h2>
+
+    <p>
+        Genoblade Deadlights será gratuito, tendo o Google Play
+        Store como plataforma inicial prevista.
+    </p>
+
+    <p>
+        Existe a possibilidade de expansão para outras plataformas,
+        incluindo Xbox e PlayStation 5, conforme as possibilidades
+        de desenvolvimento.
+    </p>
+</section>
+
+<section>
+    <h2>05. Estética e Identidade Visual</h2>
+
+    <p>
+        A identidade visual combina fantasia, elementos
+        tecnológicos e uma apresentação mágica com aspectos
+        realistas.
+    </p>
+
+    <ul>
+        <li>Design individualizado dos personagens.</li>
+        <li>Identidade visual própria para cada mundo.</li>
+        <li>Detalhes visuais e efeitos relacionados aos poderes.</li>
+        <li>Arquitetura e ambientes ligados à identidade de cada região.</li>
+        <li>Aparência dos personagens comunicando seus conceitos e arquétipos.</li>
+    </ul>
+</section>
+
+<section>
+    <h2>06. Universo e Estrutura dos Mundos</h2>
+
+    <p>
+        O universo será composto por diferentes nações e regiões,
+        com previsão de seis ou mais grandes territórios.
+    </p>
+
+    <p>
+        Essas regiões possuem características próprias e são
+        tratadas como mundos distintos, cada qual com sua
+        organização e identidade.
+    </p>
+
+    <h3>Mundos e Nações</h3>
+    <p>
+        Cada mundo ou região terá seus próprios ambientes,
+        habitantes, características culturais e organização.
+    </p>
+
+    <h3>Cidades e Civilizações</h3>
+    <p>
+        As civilizações serão desenvolvidas considerando sua
+        cultura, sociedade, arquitetura, tecnologia e relações.
+    </p>
+
+    <h3>Dimensões e Reinos</h3>
+    <p>
+        O universo também contará com dimensões e reinos
+        relacionados à cosmologia e aos aspectos espirituais
+        da obra.
+    </p>
+</section>
+
+<section>
+    <h2>07. Lore e Premissa Narrativa</h2>
+
+    <p>
+        A história parte de um conflito entre a humanidade
+        e entidades superiores.
+    </p>
+
+    <p>
+        Insatisfeitos com a humanidade, os deuses decidem
+        submetê-la a uma provação. Para eles, os humanos
+        demonstraram características que justificariam sua
+        punição, levando as divindades a iniciar um massacre
+        que eliminou uma grande parcela da população.
+    </p>
+
+    <p>
+        Os sobreviventes foram deixados vivos como parte de
+        uma lição, destinados a continuar existindo sob a
+        influência e a submissão às entidades superiores.
+    </p>
+
+    <p>
+        Entretanto, as Valkyries, que já possuíam ressentimento
+        e hostilidade em relação aos deuses, decidem se opor
+        a essa decisão. Elas se unem à humanidade e concedem
+        aos humanos poderes e magia.
+    </p>
+
+    <p>
+        Essa decisão dá início a uma guerra entre as Valkyries
+        e os deuses, provocando destruição e inúmeras mortes.
+        Após os acontecimentos, os deuses se escondem, enquanto
+        os Archons assumem o controle e a vigilância sobre a
+        humanidade.
+    </p>
+
+    <p>
+        A jornada central envolve a superação das limitações
+        espirituais da humanidade, a continuidade da guerra
+        e a possibilidade de derrotar os próprios deuses.
+    </p>
+</section>
+
+<section>
+    <h2>08. Geno e Deadlights</h2>
+
+    <div class="card">
+        <h3>Geno</h3>
+        <p>
+            Geno é uma ciência fundamentada no estudo de fórmulas
+            matemáticas capazes de moldar e manipular a matéria.
+            Sua aplicação está especialmente relacionada à matéria
+            e ao campo orgânico.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Geno Corrupted</h3>
+        <p>
+            Criaturas associadas às distorções provocadas pela
+            matéria e pelos fenômenos ligados ao Geno.
+            Inicialmente, são descritas como formas imateriais
+            e distorcidas.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Deadlights</h3>
+        <p>
+            As Deadlights estão relacionadas às formas distorcidas
+            de matéria e aos fenômenos que ultrapassam a compreensão
+            convencional da existência física.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2>09. Personagens Principais</h2>
+
+    <div class="card">
+        <h3>Protagonista Jogável</h3>
+        <p>
+            O protagonista é o personagem controlado pelo jogador,
+            com possibilidade de escolha entre a versão masculina
+            e a feminina.
+        </p>
+        <p>
+            Sua origem está diretamente ligada ao Geno. Ele nasceu
+            do próprio Geno, sendo a única matéria física que não
+            foi completamente distorcida. Essa matéria adquiriu
+            uma forma humanoide, manifestando-se como uma estrela viva.
+        </p>
+        <p>
+            Sua existência faz parte dos mistérios fundamentais
+            do universo. Durante a jornada, conduz a exploração,
+            acompanha os acontecimentos, conhece personagens e
+            participa da progressão narrativa.
+        </p>
+        <p>
+            Também possui a função de proteger a personagem-protótipo.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Personagem-Protótipo</h3>
+        <p>
+            A personagem-protótipo é uma figura feminina criada
+            a partir da gênese e do DNA dos deuses.
+        </p>
+        <p>
+            Sua existência está relacionada ao conflito entre
+            as divindades, as Valkyries e a humanidade. Ela foi
+            concebida como uma espécie de arma que poderia
+            contribuir para a vitória contra os deuses.
+        </p>
+        <p>
+            Apesar de sua origem extraordinária, sua condição
+            inicial é semelhante à de uma criança. Ela desconhece
+            o mundo ao seu redor e permanece sob análise e proteção.
+        </p>
+        <p>
+            Sua presença é extremamente importante para a narrativa.
+            Ao longo da história, ela crescerá e evoluirá conforme
+            os acontecimentos avançam.
+        </p>
+        <p>
+            O protagonista jogável terá a função de protegê-la
+            e acompanhá-la durante a jornada.
+        </p>
+    </div>
+
+    <h3>Outros Personagens</h3>
+    <p>
+        O universo contará com diversos outros personagens,
+        cada um com sua própria história, identidade, habilidades,
+        relações e participação nos acontecimentos.
+    </p>
+</section>
+
+<section>
+    <h2>10. Personagens, Classes e Elementos</h2>
+
+    <p>
+        Os personagens serão desenvolvidos individualmente,
+        com habilidades, ferramentas, características e formas
+        próprias de utilização.
+    </p>
+
+    <p>
+        Os elementos terão uma organização própria dentro do
+        universo, fazendo parte dos sistemas de poderes e das
+        relações existentes no mundo.
+    </p>
+</section>
+
+<section>
+    <h2>11. Cosmologia, Religiões e Inspirações</h2>
+
+    <p>
+        A construção do universo utiliza referências de
+        diferentes áreas do conhecimento, mitologias,
+        religiões e tradições espirituais.
+    </p>
+
+    <div>
+        <span class="tag">Gnosticismo</span>
+        <span class="tag">Hinduísmo</span>
+        <span class="tag">Budismo</span>
+        <span class="tag">Estudos espirituais</span>
+        <span class="tag">Magia e ocultismo</span>
+        <span class="tag">Mitologia romana</span>
+        <span class="tag">Mitologia grega</span>
+        <span class="tag">Referências cristãs</span>
+        <span class="tag">Ars Goetia</span>
+        <span class="tag">Mitologia nórdica</span>
+        <span class="tag">Tecnologia</span>
+        <span class="tag">Ciência</span>
+        <span class="tag">Apocalipse</span>
+    </div>
+
+    <p>
+        Essas referências servem como fontes de inspiração
+        para a construção de conceitos, entidades, mundos,
+        poderes e elementos narrativos.
+    </p>
+
+    <p>
+        A proposta não é simplesmente reproduzir essas tradições,
+        mas utilizá-las na construção de uma identidade própria.
+    </p>
+</section>
+
+<section>
+    <h2>12. Elementos, Poderes e Sistemas Espirituais</h2>
+
+    <p>
+        Os elementos e poderes terão uma organização própria
+        dentro do universo.
+    </p>
+
+    <p>
+        Essa parte deverá abordar a natureza dos elementos,
+        suas manifestações, relações e aplicações pelos personagens.
+        Também serão desenvolvidos os conceitos espirituais e
+        metafísicos relacionados à cosmologia.
+    </p>
+</section>
+
+<section>
+    <h2>13. Organizações e Facções</h2>
+
+    <p>
+        As organizações e facções terão suas próprias origens,
+        objetivos, estruturas e relações com os acontecimentos
+        do universo.
+    </p>
+
+    <p>
+        Essa categoria deverá contemplar as diferentes forças
+        que atuam no mundo, incluindo grupos humanos, entidades
+        superiores e organizações relacionadas à ciência,
+        à magia e à exploração.
+    </p>
+</section>
+
+<section>
+    <h2>14. História e Desenvolvimento Narrativo</h2>
+
+    <p>
+        A história será desenvolvida por meio de acontecimentos,
+        missões, regiões e interações com os personagens.
+    </p>
+
+    <p>
+        A progressão permitirá que o jogador conheça gradualmente
+        os diferentes aspectos do universo, acompanhe o crescimento
+        dos personagens e descubra os mistérios que envolvem o
+        Geno, as Deadlights e o conflito entre a humanidade
+        e as divindades.
+    </p>
+
+    <p>
+        A narrativa também acompanhará o crescimento da
+        personagem-protótipo e a relação estabelecida entre
+        ela e o protagonista jogável.
+    </p>
+</section>
+
+<section>
+    <h2>15. Objetivo Central</h2>
+
+    <p>
+        O objetivo central da jornada é superar as limitações
+        espirituais da humanidade, enfrentar as forças que
+        controlam o mundo e alcançar a possibilidade de derrotar
+        os deuses.
+    </p>
+
+    <p>
+        A história acompanha uma humanidade submetida a entidades
+        superiores, mas que recebe a oportunidade de desafiar
+        sua própria condição por meio da união com as Valkyries,
+        do desenvolvimento de seus poderes e dos acontecimentos
+        relacionados ao Geno.
+    </p>
+
+    <p>
+        A jornada envolve exploração, descobertas, conflitos
+        e a busca por uma liberdade que ultrapassa os limites
+        da existência humana.
+    </p>
+</section>
+
+<section>
+    <h2>16. Organização da Documentação</h2>
+
+    <p>
+        Os assuntos abaixo poderão receber páginas e documentos
+        próprios para aprofundamento:
+    </p>
+
+    <ul>
+        <li>Cosmologia e hierarquia de existência.</li>
+        <li>Mundos, dimensões, reinos e civilizações.</li>
+        <li>Personagens e suas histórias individuais.</li>
+        <li>Elementos, poderes e sistemas espirituais.</li>
+        <li>Organizações e facções.</li>
+        <li>Geno, Deadlights e Geno Corrupted.</li>
+        <li>Gameplay, combate, equipes e progressão.</li>
+        <li>Equipamentos, builds e obtenção de personagens.</li>
+        <li>História, missões e arcos narrativos.</li>
+        <li>Estética e identidade visual.</li>
+        <li>Inspirações mitológicas, religiosas e científicas.</li>
+    </ul>
+
+    <p class="note">
+        Este documento apresenta a estrutura geral do projeto.
+        Os capítulos individuais poderão aprofundar cada assunto
+        conforme o desenvolvimento de Genoblade Deadlights.
+    </p>
+</section>
+
+<footer>
+    GENOBLADE DEADLIGHTS<br>
+    Documento Geral do Projeto
+</footer>
+
+</div>
+</body>
+</html>
