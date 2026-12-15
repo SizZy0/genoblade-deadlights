@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="220" viewBox="0 0 640 220" role="img" aria-label="Weslley Gabriel - Gabiis">
+  <defs>
+    <linearGradient id="cryo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2a4a"/>
+      <stop offset=".45" stop-color="#1b6ca8"/>
+      <stop offset=".75" stop-color="#63d9d1"/>
+      <stop offset="1" stop-color="#b8f1ff"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".35"/>
+      <stop offset=".5" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="632" height="212" rx="26" fill="url(#cryo)" stroke="#dff7ff" stroke-width="3"/>
+  <rect x="4" y="4" width="632" height="212" rx="26" fill="url(#shine)"/>
+  <g fill="#ffffff" opacity=".85" font-family="Segoe UI, Arial, sans-serif">
+    <text x="36" y="52" font-size="30">❄</text>
+    <text x="560" y="58" font-size="42">❄</text>
+    <text x="520" y="185" font-size="26">❄</text>
+    <text x="70" y="190" font-size="22">❄</text>
+    <text x="470" y="40" font-size="18">✦</text>
+    <text x="120" y="42" font-size="16">✦</text>
+  </g>
+  <g text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">
+    <text x="320" y="62" font-size="19" letter-spacing="6" fill="#dff7ff" font-weight="700">❄ CRYO ❄</text>
+    <text x="320" y="122" font-size="52" fill="#ffffff" font-weight="800">Weslley Gabriel</text>
+    <text x="320" y="158" font-size="24" fill="#eafcff" font-weight="600">Gabiis · @SizZy0</text>
+    <text x="320" y="190" font-size="17" fill="#dff7ff">Criador de conteúdo · Fundador do Genoblade</text>
+  </g>
+</svg>

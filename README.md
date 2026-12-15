@@ -1,3 +1,8 @@
+<p align="center">
+  <img src="https://genshin-center.com/images/char/large/Citlali.png" alt="Citlali (Genshin Impact)" width="170">
+  <img src="assets/banner-cryo.svg" alt="Weslley Gabriel — Gabiis" width="560">
+</p>
+
 # ⚔️ Genoblade Deadlights
 
 **Um RPG mobile 3D de exploração e ação que combina ficção científica e fantasia.**
