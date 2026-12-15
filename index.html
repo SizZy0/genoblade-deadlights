@@ -4,6 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Apresentação geral de Genoblade Deadlights, um RPG mobile 3D de exploração e ação.">
+  <meta name="theme-color" content="#0b0d14">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Genoblade Deadlights | Apresentação do projeto">
+  <meta property="og:description" content="Apresentação geral de Genoblade Deadlights, um RPG mobile 3D de exploração e ação.">
+  <meta property="og:url" content="https://sizzy0.github.io/genoblade-deadlights/">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%E2%9A%94%EF%B8%8F%3C/text%3E%3C/svg%3E">
   <title>Genoblade Deadlights | Apresentação do projeto</title>
   <style>
     :root {
@@ -247,9 +254,26 @@
       .element-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
       nav { grid-template-columns: 1fr; }
     }
+
+    /* Acessibilidade e navegação */
+    :focus-visible { outline: 3px solid var(--accent-2); outline-offset: 3px; border-radius: 6px; }
+    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--panel-2); color: var(--text); padding: 10px 16px; z-index: 20; border-radius: 0 0 12px 0; }
+    .skip-link:focus { left: 0; }
+    .nav-toggle { display: none; width: 100%; margin-bottom: 12px; padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: rgba(255,255,255,.045); color: var(--text); font: inherit; font-weight: 700; cursor: pointer; }
+    aside nav a.active { color: var(--accent-2); font-weight: 800; }
+    @media (max-width: 850px) {
+      .nav-toggle { display: block; }
+      aside nav { display: none; }
+      aside nav.open { display: block; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition: none !important; }
+    }
   </style>
 </head>
 <body>
+  <a class="skip-link" href="#identidade">Pular para o conteúdo</a>
   <header class="hero" id="topo">
     <div class="eyebrow">Apresentação geral do projeto</div>
     <h1>Genoblade Deadlights</h1>
@@ -270,7 +294,8 @@
   <div class="layout">
     <aside>
       <strong>Navegação</strong>
-      <nav>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-secoes">☰ Seções do projeto</button>
+      <nav id="menu-secoes" aria-label="Seções do projeto">
         <a href="#identidade">1. Identidade</a>
         <a href="#proposta">2. Proposta</a>
         <a href="#exploracao">3. Exploração</a>
@@ -442,13 +467,13 @@
           equipes mais eficientes e escolher melhor quais personagens utilizar.
         </p>
         <div class="element-list">
-          <div class="element"><span>🔥</span>Flames / Heat</div>
+          <div class="element"><span>🔥</span>Fire</div>
           <div class="element"><span>🍀</span>Natural</div>
           <div class="element"><span>⚡</span>Lightning</div>
-          <div class="element"><span>❄️</span>Ice / Cryo</div>
+          <div class="element"><span>❄️</span>Ice</div>
           <div class="element"><span>⚔️</span>Physical</div>
           <div class="element"><span>🌪️</span>Anemo</div>
-          <div class="element"><span>🌚</span>Dark / Shadow</div>
+          <div class="element"><span>🌚</span>Dark</div>
           <div class="element"><span>🧿</span>Spectre</div>
         </div>
         <h3>Exemplos de vantagens elementares</h3>
@@ -459,8 +484,8 @@
           <span>Anemo</span><b>→</b><span>Fire</span>
           <span>Natural</span><b>→</b><span>Anemo</span>
           <span>Spectre</span><b>→</b><span>Dark</span>
-          <span>Dark</span><b>→</b><span>Electric</span>
-          <span>Electric</span><b>→</b><span>Anemo</span>
+          <span>Dark</span><b>→</b><span>Lightning</span>
+          <span>Lightning</span><b>→</b><span>Anemo</span>
         </div>
         <p>
           Alguns elementos e suas propriedades ainda são misteriosos, especialmente
@@ -686,5 +711,31 @@
     <p class="muted">Projeto em desenvolvimento. Alguns sistemas e detalhes ainda estão sendo definidos.</p>
     <a class="top-link" href="#topo">Voltar ao início ↑</a>
   </footer>
+
+  <script>
+    const toggle = document.querySelector('.nav-toggle');
+    const menu = document.getElementById('menu-secoes');
+    toggle.addEventListener('click', () => {
+      const open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    menu.addEventListener('click', (event) => {
+      if (event.target.closest('a')) {
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      }
+    });
+    const links = new Map([...menu.querySelectorAll('a[href^="#"]')].map(a => [a.getAttribute('href').slice(1), a]));
+    const observer = new IntersectionObserver((entries) => {
+      for (const entry of entries) {
+        if (entry.isIntersecting) {
+          links.forEach(a => a.classList.remove('active'));
+          const link = links.get(entry.target.id);
+          if (link) link.classList.add('active');
+        }
+      }
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    document.querySelectorAll('section[id]').forEach(section => observer.observe(section));
+  </script>
 </body>
 </html>
